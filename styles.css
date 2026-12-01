@@ -287,13 +287,11 @@ section[id] {
     align-items: end;
     gap: 2rem 3rem;
   }
+}
 
+@media (min-width: 60rem) {
   .cards {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .cards > li:last-child {
-    grid-column: 1 / -1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
