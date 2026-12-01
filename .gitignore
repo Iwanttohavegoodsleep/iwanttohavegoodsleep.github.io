@@ -1,0 +1,5 @@
+# Vim swap files and editor backups. The site once committed .index.html.swp by accident.
+*.swp
+*.swo
+*.swn
+*~
