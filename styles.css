@@ -329,15 +329,6 @@ section[id] {
   border-color: var(--accent);
 }
 
-.card-stack {
-  margin-block: 1.1rem;
-}
-
-.meta {
-  color: var(--muted);
-  margin-bottom: 0;
-}
-
 .card-links {
   display: flex;
   flex-wrap: wrap;
